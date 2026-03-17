@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>stable_pretraining package &#8212; stable-pretraining 0.1.dev1+g10eb8e9a8 documentation</title>
+    <title>stable_pretraining package &#8212; stable-pretraining 0.1.dev1+g1deab54eb documentation</title>
   
   
   
@@ -16,39 +16,43 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=d2d258e8" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
     <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
   
+  <!-- So that users can add custom icons -->
+  <script src="../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
 
-    <script src="../_static/documentation_options.js?v=ab1a5f5f"></script>
+    <script src="../_static/documentation_options.js?v=4c56e232"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
-    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'stable_pretraining';</script>
     <link rel="index" title="Index" href="../genindex/" />
     <link rel="search" title="Search" href="../search/" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
   </head>
   
   
@@ -64,19 +68,8 @@
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
 
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
-  
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
-  
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="../search/"
       method="get">
@@ -84,7 +77,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search..."
          aria-label="Search..."
          autocomplete="off"
@@ -92,8 +84,8 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
@@ -109,7 +101,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -134,20 +127,16 @@
   
   
   
-    <p class="title logo__title">stable-pretraining 0.1.dev1+g10eb8e9a8 documentation</p>
+    <p class="title logo__title">stable-pretraining 0.1.dev1+g1deab54eb documentation</p>
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         <p aria-level="2" class="caption" role="heading"><span class="caption-text">Contents:</span></p>
@@ -246,9 +235,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -331,7 +325,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -345,25 +339,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -662,6 +648,11 @@ document.write(`
 <li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.backbone/#stable_pretraining.backbone.patch_masking.MaskingOutput.ids_restore"><code class="docutils literal notranslate"><span class="pre">MaskingOutput.ids_restore</span></code></a></li>
 <li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.backbone/#stable_pretraining.backbone.patch_masking.MaskingOutput.mask"><code class="docutils literal notranslate"><span class="pre">MaskingOutput.mask</span></code></a></li>
 <li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.backbone/#stable_pretraining.backbone.patch_masking.MaskingOutput.visible"><code class="docutils literal notranslate"><span class="pre">MaskingOutput.visible</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.backbone/#stable_pretraining.backbone.patch_masking.MultiBlockMasking"><code class="docutils literal notranslate"><span class="pre">MultiBlockMasking</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.backbone/#stable_pretraining.backbone.patch_masking.MultiBlockMasking.extra_repr"><code class="docutils literal notranslate"><span class="pre">MultiBlockMasking.extra_repr()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.backbone/#stable_pretraining.backbone.patch_masking.MultiBlockMasking.forward"><code class="docutils literal notranslate"><span class="pre">MultiBlockMasking.forward()</span></code></a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.backbone/#stable_pretraining.backbone.patch_masking.PatchMasking"><code class="docutils literal notranslate"><span class="pre">PatchMasking</span></code></a><ul>
@@ -1436,6 +1427,127 @@ document.write(`
 <li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.losses/#stable_pretraining.losses.mae"><code class="docutils literal notranslate"><span class="pre">mae()</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.losses/#stable_pretraining.losses.off_diagonal"><code class="docutils literal notranslate"><span class="pre">off_diagonal()</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.losses/#stable_pretraining.losses.sinkhorn_knopp"><code class="docutils literal notranslate"><span class="pre">sinkhorn_knopp()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../stable_pretraining.methods/">stable_pretraining.methods package</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../stable_pretraining.methods/#submodules">Submodules</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../stable_pretraining.methods/#module-stable_pretraining.methods.ijepa">stable_pretraining.methods.ijepa module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.ijepa.IJEPA"><code class="docutils literal notranslate"><span class="pre">IJEPA</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.ijepa.IJEPA.forward"><code class="docutils literal notranslate"><span class="pre">IJEPA.forward()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.ijepa.IJEPAOutput"><code class="docutils literal notranslate"><span class="pre">IJEPAOutput</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.ijepa.IJEPAOutput.embedding"><code class="docutils literal notranslate"><span class="pre">IJEPAOutput.embedding</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.ijepa.IJEPAOutput.loss"><code class="docutils literal notranslate"><span class="pre">IJEPAOutput.loss</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.ijepa.IJEPAOutput.num_context"><code class="docutils literal notranslate"><span class="pre">IJEPAOutput.num_context</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.ijepa.IJEPAOutput.num_targets"><code class="docutils literal notranslate"><span class="pre">IJEPAOutput.num_targets</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.ijepa.IJEPAOutput.predictions"><code class="docutils literal notranslate"><span class="pre">IJEPAOutput.predictions</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.ijepa.IJEPAOutput.targets"><code class="docutils literal notranslate"><span class="pre">IJEPAOutput.targets</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../stable_pretraining.methods/#module-stable_pretraining.methods.lejepa">stable_pretraining.methods.lejepa module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.lejepa.EppsPulley"><code class="docutils literal notranslate"><span class="pre">EppsPulley</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.lejepa.EppsPulley.forward"><code class="docutils literal notranslate"><span class="pre">EppsPulley.forward()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.lejepa.LeJEPA"><code class="docutils literal notranslate"><span class="pre">LeJEPA</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.lejepa.LeJEPA.forward"><code class="docutils literal notranslate"><span class="pre">LeJEPA.forward()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.lejepa.LeJEPAOutput"><code class="docutils literal notranslate"><span class="pre">LeJEPAOutput</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.lejepa.LeJEPAOutput.embedding"><code class="docutils literal notranslate"><span class="pre">LeJEPAOutput.embedding</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.lejepa.LeJEPAOutput.inv_loss"><code class="docutils literal notranslate"><span class="pre">LeJEPAOutput.inv_loss</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.lejepa.LeJEPAOutput.loss"><code class="docutils literal notranslate"><span class="pre">LeJEPAOutput.loss</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.lejepa.LeJEPAOutput.sigreg_loss"><code class="docutils literal notranslate"><span class="pre">LeJEPAOutput.sigreg_loss</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.lejepa.SlicedEppsPulley"><code class="docutils literal notranslate"><span class="pre">SlicedEppsPulley</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.lejepa.SlicedEppsPulley.forward"><code class="docutils literal notranslate"><span class="pre">SlicedEppsPulley.forward()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../stable_pretraining.methods/#module-stable_pretraining.methods.mae">stable_pretraining.methods.mae module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.mae.MAE"><code class="docutils literal notranslate"><span class="pre">MAE</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.mae.MAE.forward"><code class="docutils literal notranslate"><span class="pre">MAE.forward()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.mae.MAEOutput"><code class="docutils literal notranslate"><span class="pre">MAEOutput</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.mae.MAEOutput.loss"><code class="docutils literal notranslate"><span class="pre">MAEOutput.loss</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.mae.MAEOutput.mask"><code class="docutils literal notranslate"><span class="pre">MAEOutput.mask</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.mae.MAEOutput.num_masked"><code class="docutils literal notranslate"><span class="pre">MAEOutput.num_masked</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.mae.MAEOutput.num_visible"><code class="docutils literal notranslate"><span class="pre">MAEOutput.num_visible</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.mae.MAEOutput.predictions"><code class="docutils literal notranslate"><span class="pre">MAEOutput.predictions</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../stable_pretraining.methods/#module-stable_pretraining.methods.nepa">stable_pretraining.methods.nepa module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.nepa.NEPA"><code class="docutils literal notranslate"><span class="pre">NEPA</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.nepa.NEPA.forward"><code class="docutils literal notranslate"><span class="pre">NEPA.forward()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.nepa.NEPA.forward_features"><code class="docutils literal notranslate"><span class="pre">NEPA.forward_features()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.nepa.NEPA.freeze_patch_embed"><code class="docutils literal notranslate"><span class="pre">NEPA.freeze_patch_embed()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.nepa.NEPA.get_classifier_features"><code class="docutils literal notranslate"><span class="pre">NEPA.get_classifier_features()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.nepa.NEPA.get_dense_features"><code class="docutils literal notranslate"><span class="pre">NEPA.get_dense_features()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.nepa.NEPAOutput"><code class="docutils literal notranslate"><span class="pre">NEPAOutput</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.nepa.NEPAOutput.embeddings"><code class="docutils literal notranslate"><span class="pre">NEPAOutput.embeddings</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.nepa.NEPAOutput.grid_size"><code class="docutils literal notranslate"><span class="pre">NEPAOutput.grid_size</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.nepa.NEPAOutput.loss"><code class="docutils literal notranslate"><span class="pre">NEPAOutput.loss</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.nepa.nepa_base_patch14"><code class="docutils literal notranslate"><span class="pre">nepa_base_patch14()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.nepa.nepa_large_patch14"><code class="docutils literal notranslate"><span class="pre">nepa_large_patch14()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../stable_pretraining.methods/#module-stable_pretraining.methods.salt">stable_pretraining.methods.salt module</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.salt.SALT"><code class="docutils literal notranslate"><span class="pre">SALT</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.salt.SALT.forward"><code class="docutils literal notranslate"><span class="pre">SALT.forward()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.salt.SALT.from_checkpoint"><code class="docutils literal notranslate"><span class="pre">SALT.from_checkpoint()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.salt.SALTOutput"><code class="docutils literal notranslate"><span class="pre">SALTOutput</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.salt.SALTOutput.embedding"><code class="docutils literal notranslate"><span class="pre">SALTOutput.embedding</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.salt.SALTOutput.loss"><code class="docutils literal notranslate"><span class="pre">SALTOutput.loss</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.salt.SALTOutput.num_context"><code class="docutils literal notranslate"><span class="pre">SALTOutput.num_context</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.salt.SALTOutput.num_targets"><code class="docutils literal notranslate"><span class="pre">SALTOutput.num_targets</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.salt.SALTOutput.predictions"><code class="docutils literal notranslate"><span class="pre">SALTOutput.predictions</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.salt.SALTOutput.targets"><code class="docutils literal notranslate"><span class="pre">SALTOutput.targets</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../stable_pretraining.methods/#module-stable_pretraining.methods">Module contents</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.IJEPA"><code class="docutils literal notranslate"><span class="pre">IJEPA</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.IJEPA.forward"><code class="docutils literal notranslate"><span class="pre">IJEPA.forward()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.LeJEPA"><code class="docutils literal notranslate"><span class="pre">LeJEPA</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.LeJEPA.forward"><code class="docutils literal notranslate"><span class="pre">LeJEPA.forward()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.MAE"><code class="docutils literal notranslate"><span class="pre">MAE</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.MAE.forward"><code class="docutils literal notranslate"><span class="pre">MAE.forward()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.NEPA"><code class="docutils literal notranslate"><span class="pre">NEPA</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.NEPA.forward"><code class="docutils literal notranslate"><span class="pre">NEPA.forward()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.NEPA.forward_features"><code class="docutils literal notranslate"><span class="pre">NEPA.forward_features()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.NEPA.freeze_patch_embed"><code class="docutils literal notranslate"><span class="pre">NEPA.freeze_patch_embed()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.NEPA.get_classifier_features"><code class="docutils literal notranslate"><span class="pre">NEPA.get_classifier_features()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.NEPA.get_dense_features"><code class="docutils literal notranslate"><span class="pre">NEPA.get_dense_features()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.SALT"><code class="docutils literal notranslate"><span class="pre">SALT</span></code></a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.SALT.forward"><code class="docutils literal notranslate"><span class="pre">SALT.forward()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../stable_pretraining.methods/#stable_pretraining.methods.SALT.from_checkpoint"><code class="docutils literal notranslate"><span class="pre">SALT.from_checkpoint()</span></code></a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -4168,14 +4280,16 @@ A warning is logged if using a custom DataModule without this method.</p>
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#subpackages">Subpackages</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#submodules">Submodules</a></li>
@@ -4423,8 +4537,8 @@ By stable-pretraining team
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
 
   <footer class="bd-footer">
   </footer>
